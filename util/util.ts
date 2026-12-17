@@ -1,4 +1,4 @@
-export type Coordinate = [number, number];
+export type Coordinate = readonly [number, number];
 
 export function toCoordinate(columns: number, index: number): Coordinate {
   const row = Math.floor(index / columns);
